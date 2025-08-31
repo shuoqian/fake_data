@@ -1,0 +1,88 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "title": "Practical Backend with Java",
+      "topic": "Backend",
+      "price": 79,
+      "rating": 4.6
+    },
+    {
+      "id": 2,
+      "title": "Intro to Data Science",
+      "topic": "Data Science",
+      "price": 49,
+      "rating": 4.2
+    },
+    {
+      "id": 3,
+      "title": "Modern React",
+      "topic": "Frontend",
+      "price": 59,
+      "rating": 4.5
+    },
+    {
+      "id": 4,
+      "title": "Cloud Security Essentials",
+      "topic": "Security",
+      "price": 99,
+      "rating": 4.0
+    },
+    {
+      "id": 5,
+      "title": "SQL for Analysts",
+      "topic": "Data Science",
+      "price": 39,
+      "rating": 3.8
+    },
+    {
+      "id": 6,
+      "title": "Distributed Systems in Go",
+      "topic": "Backend",
+      "price": 119,
+      "rating": 4.7
+    },
+    {
+      "id": 7,
+      "title": "TypeScript Deep Dive",
+      "topic": "Frontend",
+      "price": 69,
+      "rating": 4.1
+    },
+    {
+      "id": 8,
+      "title": "MLOps with Kubernetes",
+      "topic": "Data Science",
+      "price": 129,
+      "rating": 4.4
+    },
+    {
+      "id": 9,
+      "title": "Secure Auth & Identity",
+      "topic": "Security",
+      "price": 109,
+      "rating": 4.3
+    },
+    {
+      "id": 10,
+      "title": "Design Systems with Figma",
+      "topic": "Frontend",
+      "price": 45,
+      "rating": 3.9
+    },
+    {
+      "id": 11,
+      "title": "Event-Driven Architecture",
+      "topic": "Backend",
+      "price": 89,
+      "rating": 4.2
+    },
+    {
+      "id": 12,
+      "title": "GenAI for Analysts",
+      "topic": "Data Science",
+      "price": 79,
+      "rating": 4.0
+    }
+  ]
+}
